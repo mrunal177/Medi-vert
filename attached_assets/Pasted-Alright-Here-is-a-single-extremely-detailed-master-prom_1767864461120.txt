@@ -1,0 +1,342 @@
+Alright. Here is a **single, extremely detailed master prompt** you can use for **AI website builders, design generators, or as a creative brief** for humans.
+This is **clean, precise, non-cringe, non-flashy**, and aligned with everything we locked.
+
+You can copy-paste this **as-is**.
+
+---
+
+## 🧠 MASTER WEBSITE DESIGN PROMPT — *MEDIVERT*
+
+**Project Name:** Medivert
+**Type:** Awareness-first, design-led environmental web product
+**Tone:** Calm, serious, immersive, modern, grounded
+**Audience:** Students, young adults, environmentally conscious users
+**Primary Goal:** Create awareness → empower action → enable safe medicine disposal
+**Secondary Goal:** Community-driven learning and impact tracking
+**No donations. No guilt. No NGO aesthetic.**
+
+---
+
+## 🌍 OVERALL DESIGN PHILOSOPHY
+
+Design the website as a **quiet, immersive experience** — not loud, not flashy.
+
+The site should feel like:
+
+* reading a meaningful article
+* walking through a calm exhibition
+* discovering something important, not being sold to
+
+**Minimal animation. Strong typography. Thoughtful pacing.**
+
+---
+
+## 🎨 COLOR PALETTE (STRICT)
+
+Use a **natural, warm palette** based on greens, browns, and wine-maroon.
+
+### Base Colors
+
+* Background (paper): `#F6F7F4`
+* Primary text (ink): `#1F1C1A`
+
+### Greens (Nature / Environment)
+
+* Forest green: `#2F5D50`
+* Olive green: `#6F8F72`
+* Sage green (light accents): `#C9D8C5`
+
+### Browns (Earth / Grounding)
+
+* Cocoa brown: `#4A3428`
+* Clay brown: `#9C6B4E`
+* Linen (cards): `#EFE8DE`
+
+### Maroon (Urgency / Human impact)
+
+* Wine maroon: `#7A2E3A`
+* Soft wine (hover only): `#A04A55`
+
+### Rules
+
+* **Greens + browns dominate**
+* **Maroon ONLY for CTAs or human-related actions**
+* No bright colors
+* No gradients unless extremely subtle
+
+---
+
+## 🖋️ TYPOGRAPHY
+
+### Headings
+
+* Serif or elegant modern serif
+* Large, spaced, calm
+* Example style: editorial headline
+
+### Body text
+
+* Clean sans-serif
+* High readability
+* Generous line height
+
+### Font Behavior
+
+* Headings feel *heavy*
+* Body feels *light*
+* No decorative fonts
+
+---
+
+## 🏠 LANDING PAGE — SCENE BASED SCROLL
+
+---
+
+### 🖤 SCENE 1 — **Silent Shock**
+
+**Purpose:** Emotional awareness
+
+#### Layout
+
+* Full screen section
+* Centered headline
+* Minimal content
+* No navbar
+* No buttons
+* No links
+
+#### Headline (Typing Effect)
+
+Text:
+
+> “Unused medicines don’t disappear.”
+
+* Appears with **slow typing animation**
+* Cursor blinks while typing
+* Cursor disappears when sentence completes
+* After typing completes, everything becomes still
+
+#### Subtext
+
+One calm line below:
+
+> “They travel through our water, soil, and ecosystems.”
+
+Fade in gently after headline completes.
+
+#### Background
+
+* Light paper texture
+* Static background (no heavy motion)
+* Optional: extremely subtle grain
+* No particles
+* No floating elements
+
+#### Stats
+
+* 2–3 stats only
+* Appear with gentle fade + upward motion
+* No looping animation
+
+#### End of Scene
+
+* Simple scroll indicator (mouse icon only)
+* No “Scroll to continue” text
+
+---
+
+### 🌿 SCENE 2 — **What Can You Do?**
+
+**Purpose:** Empowerment
+
+#### Navbar
+
+* Appears smoothly at the start of this scene
+* Transparent background initially
+* Becomes solid on scroll
+* Minimal items only
+
+#### Heading
+
+Text:
+
+> “You can reduce the harm. Starting today.”
+
+#### Action Cards (Main Navigation)
+
+4 cards, evenly spaced:
+
+1. Learn
+2. Find Drop-Offs (Map)
+3. Community
+4. Contribute
+
+Each card:
+
+* Icon + title
+* One-line description
+* Soft hover lift
+* No flashy animations
+* Click → navigates to page
+
+---
+
+## 📘 LEARN PAGE
+
+**Purpose:** Educate calmly
+
+#### Layout
+
+* Clean vertical layout
+* Section-based
+
+#### Content Sections
+
+* Why medicine disposal matters
+* What happens if you don’t
+* Safe vs unsafe disposal
+* Medicine types (accordion or tabs)
+
+#### Interaction
+
+* Expand/collapse only
+* No auto animations
+* No infinite scroll
+
+---
+
+## 🗺️ MAP PAGE
+
+**Purpose:** Practical action
+
+#### Phase 1
+
+* Static map UI
+* Search input (city / pincode)
+* Mock locations
+* Clean empty state
+
+#### Design Feel
+
+* Functional
+* Clear
+* Calm
+
+No emotional storytelling here.
+
+---
+
+## 👥 COMMUNITY PAGE
+
+**Purpose:** Peer-driven awareness
+
+#### Without Login
+
+* Read stories
+* View tips
+* Learn from others
+
+#### With Login
+
+* Post experiences
+* Like / save tips
+* Comment
+
+#### Tone
+
+* Reflective
+* Calm
+* Non-social-media
+
+No likes count dominance. No follower metrics.
+
+---
+
+## 🌱 CONTRIBUTE PAGE
+
+**Purpose:** Participate without pressure
+
+Options:
+
+* Join awareness drives
+* Share disposal locations
+* Volunteer opportunities (future)
+
+**No donation messaging.**
+
+---
+
+## 🔐 AUTH & DASHBOARD (OPTIONAL)
+
+Login is optional and introduced **after value is shown**.
+
+Dashboard shows:
+
+* Actions taken
+* Awareness shared
+* Estimated impact
+* Soft streaks
+
+Tone:
+Encouraging, never competitive.
+
+---
+
+## 🎞️ ANIMATION RULES (VERY IMPORTANT)
+
+* Animations must be **slow**
+* Only animate once
+* No looping decorative motion
+* Motion must serve meaning
+
+Allowed:
+
+* Typing headline
+* Count-up stats
+* Hover lifts
+* Gentle fades
+
+Not allowed:
+
+* Floating particles
+* Constant background motion
+* Overuse of parallax
+
+---
+
+## 📏 SCROLL & LAYOUT RULES
+
+* Landing page ≤ 2 scrolls
+* Every scroll reveals *new meaning*
+* If nothing new → cut it
+
+Whitespace is intentional.
+
+---
+
+## 🧠 FINAL FEELING USER SHOULD HAVE
+
+> “I didn’t know this mattered.”
+> “Now I understand.”
+> “I know what to do.”
+> “I want to do better.”
+
+---
+
+## 🚫 WHAT THIS WEBSITE SHOULD NEVER FEEL LIKE
+
+* NGO brochure
+* College project
+* Marketing landing page
+* Animation showcase
+* Donation funnel
+
+---
+
+If you want next, I can:
+
+* Turn this into a **Figma-ready design brief**
+* Convert it into a **Prompt for V0 / Framer / Webflow**
+* Or **translate this directly into component-level UI specs**
+
+Say what you want to do next — we’re building this properly now.
